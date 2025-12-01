@@ -1,49 +1,26 @@
-# Project: Randomized Fingerprinting (Freivald’s Test)
+# Randomized Fingerprinting: Freivald’s Algorithm
 
-This project implements and analyzes Freivald's randomized algorithm for verifying matrix multiplication ($A \times B = C$) and compares it against the standard deterministic $O(n^3)$ algorithm.
+> **Team Member:** Sai Veeksha Tavva
 
-All algorithms are implemented from scratch in Python.
+## 📌 Project Overview
 
-## Project Structure
+This project investigates the efficiency of **Randomized Algorithms** for verifying matrix multiplication. Specifically, it implements **Freivald's Algorithm** (Fingerprinting) to verify if $A \times B = C$ in $O(n^2)$ time, compared to the standard deterministic verification which takes $O(n^3)$.
 
-FREIVALDS_PROJECT/
-├── .gitignore
-├── README.md
-├── requirements.txt
-├── run_experiments.py
-├── algorithms/
-│   ├── __init__.py
-│   ├── baseline_multiply.py
-│   ├── freivalds_test.py
-│   └── utils.py
-└── Project_Report.md
+The implementation is built **from scratch** in pure Python (without using NumPy for core matrix logic) to strictly demonstrate the algorithmic complexity and probabilistic guarantees.
 
-## How to Install and Run
+## 📂 Project Structure
 
-This project requires Python 3.x and `matplotlib`.
+Based on the repository organization:
 
-1.  **Clone the repository:**
-    ```bash
-    git clone [your-github-repo-url]
-    cd FREIVALDS_PROJECT
-    ```
-
-2.  **Create a virtual environment (Recommended):**
-    ```bash
-    python -m venv venv
-    source venv/bin/activate  # On Windows, use `venv\Scripts\activate`
-    ```
-
-3.  **Install dependencies:**
-    ```bash
-    pip install -r requirements.txt
-    ```
-
-4.  **Run the experiments:**
-    ```bash
-    python run_experiments.py
-    ```
-
-This script will execute all experiments and:
-1.  Print the results for Experiment 2 and the Bonus Experiment to the console.
-2.  Generate and display a plot for Experiment 1, saving it as `performance_graph.png`.
+```text
+AAD_PROJECT/
+├── algorithms/                 # Core logic modules
+│   ├── baseline_multiply.py    # Deterministic O(n^3) matrix multiplication
+│   ├── freivalds_test.py       # Randomized O(n^2) Freivald's verification
+│   └── utils.py                # Matrix generation and helper functions
+├── Fingerprinting.ipynb        # Main project report, analysis, and visualization
+├── run_experiment.py           # Script to run performance benchmarks
+├── requirements.txt            # Python dependencies
+├── performance_graph.png       # Generated performance comparison plot
+├── Project_Report.md           # Markdown export of the analysis
+└── README.md                   # Project documentation
